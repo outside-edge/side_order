@@ -1,18 +1,18 @@
 {
   "inputs": {
-    "data/context/matches.csv": "6dc3e5a12c754e26ae7863c43953ebb89e8b3ba6ce6badf3fae08637a6dd32ce",
-    "data/context/manifest.json": "d9ac1b06cf64d1166787bd53c29487460a75cfe995f8dd832a86bf441533caa3",
+    "data/context/matches.csv": "f6e5035d521095f2db82bfad93679ece884b14d9c2741c8c73f8ca97683ced47",
+    "data/context/manifest.json": "af64525024133764e6fba3987de978768baafe9544b2c938750eb52677998d35",
     "data/cricket_matches.csv": "3eb11105d53ac7acd103c77e05a13434900978020a1c0fc483edb139161aab9f",
     "data/raw/context/ground_bridge/grounds.csv": "6a54434306f1738383c5db22cfefbb7c52114796adc5583a9d31cad96fc8c70a",
     "data/raw/context/ground_bridge/manifest.json": "58a9cce160f84553612e08910bb9b8b9c69be065d1cf63ae1eac859f551d627a",
     "R/models/venues.R": "7e170c00c5ebd7c60a8251f34ecfbe0ac8aebe20909814677fe59cf277428f49"
   },
   "files": {
-    "coverage.csv": "923dec3387d385839e4e992e1cde86c069597fa102ce74a0264dff4f27706f26",
-    "matches.csv": "486b7f3e883dffebce5f178be0051910e9a911882b09aaf805b35abae22bfd65",
-    "venue_audit.csv": "551d70fe2a754d57a38a80b57eef1569806b50946bd2bc06a6621f1ac7715f58"
+    "coverage.csv": "0a7b9c0f0c438dce6621e28f6c2ad408288f98337a2f54ae0bd34641b1ef7e5b",
+    "matches.csv": "9f476631c891c90b055eed8fb0804b17369fe11cd2c360255350bb228510f5fb",
+    "venue_audit.csv": "684f32b3824b4f1a7c37b1b54699d1097a4aa48fc47b6450e51f883b4adfc7c3"
   },
-  "rows": 11905,
+  "rows": 11997,
   "policy": "Preserve all rows; fill only missing countries using a pinned dated ground bridge",
   "eligibility": "Completed scored national-team matches starting in 2000 or later; no invitational XIs"
 }

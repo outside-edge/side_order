@@ -3,9 +3,9 @@
   "sampler": {
     "num_divergent": [0, 0, 0, 0],
     "num_max_treedepth": [0, 0, 0, 0],
-    "ebfmi": [1.0041, 0.9021, 0.9742, 0.8685]
+    "ebfmi": [1.0237, 0.9477, 0.9577, 1.0063]
   },
-  "max_rhat": 1.0074,
-  "min_bulk_ess": 689.0768,
-  "min_tail_ess": 582.2755
+  "max_rhat": 1.005,
+  "min_bulk_ess": 927.2617,
+  "min_tail_ess": 978.298
 }

@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "as_of": "2026-10-25",
+  "as_of": "2026-12-14",
   "match_counts": {
-    "ODI": 5047,
-    "T20I": 4220,
-    "Test": 2638
+    "ODI": 5089,
+    "T20I": 4258,
+    "Test": 2650
   },
   "last_result": {
-    "ODI": "2026-10-25",
-    "T20I": "2026-10-25",
-    "Test": "2026-10-22"
+    "ODI": "2026-12-14",
+    "T20I": "2026-12-14",
+    "Test": "2026-12-13"
   },
   "outcome_counts": {
-    "drawn": 797,
-    "no result": 280,
+    "drawn": 803,
+    "no result": 283,
     "tied": 97,
-    "win": 10731
+    "win": 10814
   },
   "sources": [
     {
@@ -1355,8 +1355,8 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=1;id=2025;type=year",
       "format": "Test",
       "year": 2025,
-      "fetched_at": "2026-10-26T06:55:20Z",
-      "sha256": "32886af7fec1bf96916e33bfd3155ad307b689623167eab31d2eb614857e735a",
+      "fetched_at": "2026-12-15T01:30:36Z",
+      "sha256": "591ca8bdda8520d27ee2dea568169a495aa9a73a998d528e272f97d1429717e1",
       "rows": 42
     },
     {
@@ -1364,9 +1364,9 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=1;id=2026;type=year",
       "format": "Test",
       "year": 2026,
-      "fetched_at": "2026-10-26T06:55:26Z",
-      "sha256": "162383518c04fd55139b4a835681cdaee9f60a60899e65003f39d070a95fa4aa",
-      "rows": 23
+      "fetched_at": "2026-12-15T01:30:42Z",
+      "sha256": "8271a934d98b62204f583d1a8a32d22a242ea55f84714b9d388ae030a8353295",
+      "rows": 35
     },
     {
       "url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=1971;type=year",
@@ -1859,8 +1859,8 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=2;id=2025;type=year",
       "format": "ODI",
       "year": 2025,
-      "fetched_at": "2026-10-26T06:55:40Z",
-      "sha256": "e348d077900c221502d98b4da9119b996e58dc1d7472084b005a3f0973b1d22d",
+      "fetched_at": "2026-12-15T01:30:49Z",
+      "sha256": "bfc9eb1037ff79778fa86241554305323b70ebc4c19987a1c6de7cdf905682cd",
       "rows": 115
     },
     {
@@ -1868,9 +1868,9 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=2;id=2026;type=year",
       "format": "ODI",
       "year": 2026,
-      "fetched_at": "2026-10-26T06:55:50Z",
-      "sha256": "3e4cbc73bfff58144968b9860b8c1384591359bbe5a5d6ebb2f638f9998e0b3e",
-      "rows": 111
+      "fetched_at": "2026-12-15T01:30:57Z",
+      "sha256": "3d840e1a60184a3b001e11cac3466e35c23670dd65bbce8411a7a4f4775002db",
+      "rows": 153
     },
     {
       "url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2005;type=year",
@@ -2057,8 +2057,8 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2025;type=year",
       "format": "T20I",
       "year": 2025,
-      "fetched_at": "2026-10-26T06:56:32Z",
-      "sha256": "ff3d14b90e31a6f0b7437320a849d3ab6031293bcbdff1439db85da22233aa48",
+      "fetched_at": "2026-12-15T01:31:12Z",
+      "sha256": "1e9ba00d481611e75a27bf63dea55149e6bf69b769c7e82a6d97efca7e80cafc",
       "rows": 579
     },
     {
@@ -2066,12 +2066,12 @@
       "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2026;type=year",
       "format": "T20I",
       "year": 2026,
-      "fetched_at": "2026-10-26T06:57:15Z",
-      "sha256": "3d6a25ef3c404feef1fcd57750fbb36c2a07ebc303c18b5e9c057ab7a1a7402a",
-      "rows": 561
+      "fetched_at": "2026-12-15T01:31:25Z",
+      "sha256": "02df82e5ddb21aa2d6132b73e939e10ed05f8d3a18055aa7fdd89dfccec44c01",
+      "rows": 599
     }
   ],
-  "matches_sha256": "93493cb0b02e7fa2d725780fcaff15b3948b0d2f20c70a0a91e059547e7ba733",
+  "matches_sha256": "dae3cff7c5d79449b526c48c27358e32c20ed500cdff0f58d56a33821529d4ec",
   "code_sha256": {
     "R/acquisition.R": "70a51080e845100a95fe9b96cdc70a5803a1f1ecc4b19872eafedd37a8abdf0e",
     "R/elo.R": "bb6a9d4cd716eb0f2215f06797f19f0af82851e86554fd7785cd53e4074c6a94",

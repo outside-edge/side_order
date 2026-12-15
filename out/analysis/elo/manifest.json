@@ -1,7 +1,7 @@
 {
   "model": "elo",
-  "as_of": "2026-10-25",
-  "input_sha256": "93493cb0b02e7fa2d725780fcaff15b3948b0d2f20c70a0a91e059547e7ba733",
+  "as_of": "2026-12-14",
+  "input_sha256": "dae3cff7c5d79449b526c48c27358e32c20ed500cdff0f58d56a33821529d4ec",
   "specification": {
     "model": "elo",
     "implementation": "EloRating::e.single",
@@ -33,9 +33,9 @@
     "provisional_matches": 10
   },
   "last_result": {
-    "ODI": "2026-10-25",
-    "T20I": "2026-10-25",
-    "Test": "2026-10-22"
+    "ODI": "2026-12-14",
+    "T20I": "2026-12-14",
+    "Test": "2026-12-13"
   },
   "r_version": "4.6.0",
   "code_sha256": {
@@ -49,10 +49,10 @@
     "scripts/pipeline.R": "0ffb82ce50108112a9a7a03bad83190a93ed135036d4176264f120faad52b6c1"
   },
   "files": {
-    "k_selection.csv": "469c86ef03761c1a45ecde9628486f96688f1a074a1102c736f0aafa48b0472d",
-    "k_tuning.csv": "13f5b92b42fd5bd10d484035d7ca5ba058d789ce3ba914e0f7eccbd964b5cdb2",
-    "latest.csv": "a4e4b5f6f86d0c0141852413e227b84c51d84435c25ff970d036714746c26c99",
-    "monthly.csv": "27699912d60f2190d0bca43b10377659d7a1c67c71a92fe4e22c5de4b7656e89",
-    "updates.csv": "8c072c9f5a27e402ac01ca553f790d12cb7facfdbdc5846060f221021e61c943"
+    "k_selection.csv": "0202635983a8aff29b5004628b7addfe2a795fafaa166a1f1f2bb1d561475b7d",
+    "k_tuning.csv": "46a1c6d253dfbc88a0a6238d110216bafacc4b4e822bd0b17937328e1762d489",
+    "latest.csv": "3101829cdea48c327620988e079247d7559f394a4d1fecdf90cfdc151d1ebbf5",
+    "monthly.csv": "0947fde22827b91f5c707f54754be1723cbe9e5cf58c018e8964c4e97b9b389f",
+    "updates.csv": "b377436e1e578fdd9ec251cab9e755f14333ce0129eb3c2a5fa0cffe14270c19"
   }
 }

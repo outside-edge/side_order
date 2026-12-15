@@ -1,8 +1,8 @@
 {
   "analysis": {
     "model": "elo",
-    "as_of": "2026-10-25",
-    "input_sha256": "93493cb0b02e7fa2d725780fcaff15b3948b0d2f20c70a0a91e059547e7ba733",
+    "as_of": "2026-12-14",
+    "input_sha256": "dae3cff7c5d79449b526c48c27358e32c20ed500cdff0f58d56a33821529d4ec",
     "specification": {
       "model": "elo",
       "implementation": "EloRating::e.single",
@@ -245,9 +245,9 @@
       "provisional_matches": 10
     },
     "last_result": {
-      "ODI": "2026-10-25",
-      "T20I": "2026-10-25",
-      "Test": "2026-10-22"
+      "ODI": "2026-12-14",
+      "T20I": "2026-12-14",
+      "Test": "2026-12-13"
     },
     "r_version": "4.6.0",
     "code_sha256": {
@@ -261,31 +261,31 @@
       "scripts/pipeline.R": "0ffb82ce50108112a9a7a03bad83190a93ed135036d4176264f120faad52b6c1"
     },
     "files": {
-      "k_selection.csv": "469c86ef03761c1a45ecde9628486f96688f1a074a1102c736f0aafa48b0472d",
-      "k_tuning.csv": "13f5b92b42fd5bd10d484035d7ca5ba058d789ce3ba914e0f7eccbd964b5cdb2",
-      "latest.csv": "a4e4b5f6f86d0c0141852413e227b84c51d84435c25ff970d036714746c26c99",
-      "monthly.csv": "27699912d60f2190d0bca43b10377659d7a1c67c71a92fe4e22c5de4b7656e89",
-      "updates.csv": "8c072c9f5a27e402ac01ca553f790d12cb7facfdbdc5846060f221021e61c943"
+      "k_selection.csv": "0202635983a8aff29b5004628b7addfe2a795fafaa166a1f1f2bb1d561475b7d",
+      "k_tuning.csv": "46a1c6d253dfbc88a0a6238d110216bafacc4b4e822bd0b17937328e1762d489",
+      "latest.csv": "3101829cdea48c327620988e079247d7559f394a4d1fecdf90cfdc151d1ebbf5",
+      "monthly.csv": "0947fde22827b91f5c707f54754be1723cbe9e5cf58c018e8964c4e97b9b389f",
+      "updates.csv": "b377436e1e578fdd9ec251cab9e755f14333ce0129eb3c2a5fa0cffe14270c19"
     }
   },
   "source": {
     "schema_version": 1,
-    "as_of": "2026-10-25",
+    "as_of": "2026-12-14",
     "match_counts": {
-      "ODI": 5047,
-      "T20I": 4220,
-      "Test": 2638
+      "ODI": 5089,
+      "T20I": 4258,
+      "Test": 2650
     },
     "last_result": {
-      "ODI": "2026-10-25",
-      "T20I": "2026-10-25",
-      "Test": "2026-10-22"
+      "ODI": "2026-12-14",
+      "T20I": "2026-12-14",
+      "Test": "2026-12-13"
     },
     "outcome_counts": {
-      "drawn": 797,
-      "no result": 280,
+      "drawn": 803,
+      "no result": 283,
       "tied": 97,
-      "win": 10731
+      "win": 10814
     },
     "sources": [
       {
@@ -1625,8 +1625,8 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=1;id=2025;type=year",
         "format": "Test",
         "year": 2025,
-        "fetched_at": "2026-10-26T06:55:20Z",
-        "sha256": "32886af7fec1bf96916e33bfd3155ad307b689623167eab31d2eb614857e735a",
+        "fetched_at": "2026-12-15T01:30:36Z",
+        "sha256": "591ca8bdda8520d27ee2dea568169a495aa9a73a998d528e272f97d1429717e1",
         "rows": 42
       },
       {
@@ -1634,9 +1634,9 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=1;id=2026;type=year",
         "format": "Test",
         "year": 2026,
-        "fetched_at": "2026-10-26T06:55:26Z",
-        "sha256": "162383518c04fd55139b4a835681cdaee9f60a60899e65003f39d070a95fa4aa",
-        "rows": 23
+        "fetched_at": "2026-12-15T01:30:42Z",
+        "sha256": "8271a934d98b62204f583d1a8a32d22a242ea55f84714b9d388ae030a8353295",
+        "rows": 35
       },
       {
         "url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=2;id=1971;type=year",
@@ -2129,8 +2129,8 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=2;id=2025;type=year",
         "format": "ODI",
         "year": 2025,
-        "fetched_at": "2026-10-26T06:55:40Z",
-        "sha256": "e348d077900c221502d98b4da9119b996e58dc1d7472084b005a3f0973b1d22d",
+        "fetched_at": "2026-12-15T01:30:49Z",
+        "sha256": "bfc9eb1037ff79778fa86241554305323b70ebc4c19987a1c6de7cdf905682cd",
         "rows": 115
       },
       {
@@ -2138,9 +2138,9 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=2;id=2026;type=year",
         "format": "ODI",
         "year": 2026,
-        "fetched_at": "2026-10-26T06:55:50Z",
-        "sha256": "3e4cbc73bfff58144968b9860b8c1384591359bbe5a5d6ebb2f638f9998e0b3e",
-        "rows": 111
+        "fetched_at": "2026-12-15T01:30:57Z",
+        "sha256": "3d840e1a60184a3b001e11cac3466e35c23670dd65bbce8411a7a4f4775002db",
+        "rows": 153
       },
       {
         "url": "https://stats.espncricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2005;type=year",
@@ -2327,8 +2327,8 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2025;type=year",
         "format": "T20I",
         "year": 2025,
-        "fetched_at": "2026-10-26T06:56:32Z",
-        "sha256": "ff3d14b90e31a6f0b7437320a849d3ab6031293bcbdff1439db85da22233aa48",
+        "fetched_at": "2026-12-15T01:31:12Z",
+        "sha256": "1e9ba00d481611e75a27bf63dea55149e6bf69b769c7e82a6d97efca7e80cafc",
         "rows": 579
       },
       {
@@ -2336,12 +2336,12 @@
         "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=3;id=2026;type=year",
         "format": "T20I",
         "year": 2026,
-        "fetched_at": "2026-10-26T06:57:15Z",
-        "sha256": "3d6a25ef3c404feef1fcd57750fbb36c2a07ebc303c18b5e9c057ab7a1a7402a",
-        "rows": 561
+        "fetched_at": "2026-12-15T01:31:25Z",
+        "sha256": "02df82e5ddb21aa2d6132b73e939e10ed05f8d3a18055aa7fdd89dfccec44c01",
+        "rows": 599
       }
     ],
-    "matches_sha256": "93493cb0b02e7fa2d725780fcaff15b3948b0d2f20c70a0a91e059547e7ba733",
+    "matches_sha256": "dae3cff7c5d79449b526c48c27358e32c20ed500cdff0f58d56a33821529d4ec",
     "code_sha256": {
       "R/acquisition.R": "70a51080e845100a95fe9b96cdc70a5803a1f1ecc4b19872eafedd37a8abdf0e",
       "R/elo.R": "bb6a9d4cd716eb0f2215f06797f19f0af82851e86554fd7785cd53e4074c6a94",
@@ -2354,7 +2354,7 @@
     }
   },
   "visualization": {
-    "analysis_sha256": "649041a5d630b3040ab4599df0add64a740cf6bd904bc9eb9dbb106f828d7828",
+    "analysis_sha256": "57709dc596b74a9e5c6f8cbb33aba91a3a75e78f71db7041c21c1a52ab888902",
     "code_sha256": {
       "R/acquisition.R": "70a51080e845100a95fe9b96cdc70a5803a1f1ecc4b19872eafedd37a8abdf0e",
       "R/elo.R": "bb6a9d4cd716eb0f2215f06797f19f0af82851e86554fd7785cd53e4074c6a94",
@@ -2366,18 +2366,18 @@
       "scripts/pipeline.R": "0ffb82ce50108112a9a7a03bad83190a93ed135036d4176264f120faad52b6c1"
     },
     "files": {
-      "odi_history.png": "e675a5ef35aa80b6afa35ee7ce874653041235b97a432108589353c4c61936dd",
-      "odi_history.svg": "29aea7456f25534523f0be852d960fa0a8a116932e8fff4bef29db2ccfa7a742",
-      "odi.png": "44fcebda8fd300e4ed50ed8c4e72f756efd7ee5b7c08a1f5258298426c10e51b",
-      "odi.svg": "9163b436c1e876c0d56dbd82f48ded9b27e589e81cd44a2f0933cfac19bff24c",
-      "t20i_history.png": "240983993391be51a6992026ce7c64b2b2c8689cd5f0982cdfcea04197c2e5b3",
-      "t20i_history.svg": "736db8be92654059e6a3987711ca7899cfd5a08d7f55adff90a0dc1c192c7211",
-      "t20i.png": "49a3ab8904e58f9e1d951feb10a17f116d6d758005a91b2ba7044cdda702bbf0",
-      "t20i.svg": "661102ff77e5f2deabf77bf75e83c3e07563a644998e36c3241ac046e5fd6c78",
-      "test_history.png": "fb76be763467041d6a5bac4f1d73cdde9e6aa630dcce1ce9c116fb169bf41c13",
-      "test_history.svg": "79f6920a30361749823d475b7d832f4da2ed14c34f25cf8f3b2ff347dcf48666",
-      "test.png": "6ed4bf6d75a58d4b73bda37c15d276fca3dcf8ebd82cc578dfd3e221dbfb2b61",
-      "test.svg": "9f2acc597f01abbcf40554217be80f1136cf396b947013e03920c08ef1dc7904"
+      "odi_history.png": "d630c418a6adcf68d7595d634652b494bd65d4638138437d0cf24165d5855adc",
+      "odi_history.svg": "76e930926a4570346647320e1ec7ffa6d566e4123b94a9f3ac0e4b76c7aaec37",
+      "odi.png": "ca74e4e63f4bf7182c56e040a77831e4c35b9d54a5b5f3a51cdafdffda882de2",
+      "odi.svg": "1b6c0e3330e0ea7d27700585c011d621d139a67418fa04b8e25f001a594b4a43",
+      "t20i_history.png": "a2141163b0999a83a3b7109b8cfd1656c7a1e793bb36e7d31873112bce2f2713",
+      "t20i_history.svg": "85aff7fe33b0c727d6c36edee865d15b1dfca66b212459c39e40132b95d935f5",
+      "t20i.png": "4b4c83b639c51379aef8f8c4d83827d3daad11ee0a905cd2d71cff1c83dbf7e5",
+      "t20i.svg": "655e57bc09e390702996e75b5872f0432fd9c5cbb207c69454e9eede3ed089c9",
+      "test_history.png": "f49e7a20b06d6cf023666cb67273e3483b92085e6a814ad56c9126f534d3ef7f",
+      "test_history.svg": "3b802b63edcb0780fd155f333654a1e48f367f2101f62014329ec8853657604e",
+      "test.png": "1c7815b251c69e65fdf984f63f6d7f984f998ab92ab698714446b3b58f6e3417",
+      "test.svg": "26150f0a74691a3aff0709fb130818109799be3298cf6d738f48c356cdb91932"
     }
   },
   "code_sha256": {
@@ -2391,23 +2391,23 @@
     "scripts/pipeline.R": "0ffb82ce50108112a9a7a03bad83190a93ed135036d4176264f120faad52b6c1"
   },
   "files": {
-    "index.md": "716ee968d1eb84b01f41bc096b4f180987892f6cdacf2885782b570db57e91e3",
-    "k_selection.csv": "469c86ef03761c1a45ecde9628486f96688f1a074a1102c736f0aafa48b0472d",
-    "k_tuning.csv": "13f5b92b42fd5bd10d484035d7ca5ba058d789ce3ba914e0f7eccbd964b5cdb2",
-    "latest.csv": "a4e4b5f6f86d0c0141852413e227b84c51d84435c25ff970d036714746c26c99",
-    "monthly.csv": "27699912d60f2190d0bca43b10377659d7a1c67c71a92fe4e22c5de4b7656e89",
-    "odi_history.png": "e675a5ef35aa80b6afa35ee7ce874653041235b97a432108589353c4c61936dd",
-    "odi_history.svg": "29aea7456f25534523f0be852d960fa0a8a116932e8fff4bef29db2ccfa7a742",
-    "odi.png": "44fcebda8fd300e4ed50ed8c4e72f756efd7ee5b7c08a1f5258298426c10e51b",
-    "odi.svg": "9163b436c1e876c0d56dbd82f48ded9b27e589e81cd44a2f0933cfac19bff24c",
-    "t20i_history.png": "240983993391be51a6992026ce7c64b2b2c8689cd5f0982cdfcea04197c2e5b3",
-    "t20i_history.svg": "736db8be92654059e6a3987711ca7899cfd5a08d7f55adff90a0dc1c192c7211",
-    "t20i.png": "49a3ab8904e58f9e1d951feb10a17f116d6d758005a91b2ba7044cdda702bbf0",
-    "t20i.svg": "661102ff77e5f2deabf77bf75e83c3e07563a644998e36c3241ac046e5fd6c78",
-    "test_history.png": "fb76be763467041d6a5bac4f1d73cdde9e6aa630dcce1ce9c116fb169bf41c13",
-    "test_history.svg": "79f6920a30361749823d475b7d832f4da2ed14c34f25cf8f3b2ff347dcf48666",
-    "test.png": "6ed4bf6d75a58d4b73bda37c15d276fca3dcf8ebd82cc578dfd3e221dbfb2b61",
-    "test.svg": "9f2acc597f01abbcf40554217be80f1136cf396b947013e03920c08ef1dc7904",
-    "updates.csv": "8c072c9f5a27e402ac01ca553f790d12cb7facfdbdc5846060f221021e61c943"
+    "index.md": "3903eb36b37f65f2cbaade7e301a3d635bf9d7fe5f56bb2f4ec33e3835db226f",
+    "k_selection.csv": "0202635983a8aff29b5004628b7addfe2a795fafaa166a1f1f2bb1d561475b7d",
+    "k_tuning.csv": "46a1c6d253dfbc88a0a6238d110216bafacc4b4e822bd0b17937328e1762d489",
+    "latest.csv": "3101829cdea48c327620988e079247d7559f394a4d1fecdf90cfdc151d1ebbf5",
+    "monthly.csv": "0947fde22827b91f5c707f54754be1723cbe9e5cf58c018e8964c4e97b9b389f",
+    "odi_history.png": "d630c418a6adcf68d7595d634652b494bd65d4638138437d0cf24165d5855adc",
+    "odi_history.svg": "76e930926a4570346647320e1ec7ffa6d566e4123b94a9f3ac0e4b76c7aaec37",
+    "odi.png": "ca74e4e63f4bf7182c56e040a77831e4c35b9d54a5b5f3a51cdafdffda882de2",
+    "odi.svg": "1b6c0e3330e0ea7d27700585c011d621d139a67418fa04b8e25f001a594b4a43",
+    "t20i_history.png": "a2141163b0999a83a3b7109b8cfd1656c7a1e793bb36e7d31873112bce2f2713",
+    "t20i_history.svg": "85aff7fe33b0c727d6c36edee865d15b1dfca66b212459c39e40132b95d935f5",
+    "t20i.png": "4b4c83b639c51379aef8f8c4d83827d3daad11ee0a905cd2d71cff1c83dbf7e5",
+    "t20i.svg": "655e57bc09e390702996e75b5872f0432fd9c5cbb207c69454e9eede3ed089c9",
+    "test_history.png": "f49e7a20b06d6cf023666cb67273e3483b92085e6a814ad56c9126f534d3ef7f",
+    "test_history.svg": "3b802b63edcb0780fd155f333654a1e48f367f2101f62014329ec8853657604e",
+    "test.png": "1c7815b251c69e65fdf984f63f6d7f984f998ab92ab698714446b3b58f6e3417",
+    "test.svg": "26150f0a74691a3aff0709fb130818109799be3298cf6d738f48c356cdb91932",
+    "updates.csv": "b377436e1e578fdd9ec251cab9e755f14333ce0129eb3c2a5fa0cffe14270c19"
   }
 }

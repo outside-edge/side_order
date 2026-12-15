@@ -3,7 +3,7 @@
   "request_url": "https://stats.cricinfo.com/ci/engine/records/team/match_results.html?class=2;id=2026;type=year",
   "format": "ODI",
   "year": 2026,
-  "fetched_at": "2026-10-26T06:55:50Z",
-  "sha256": "3e4cbc73bfff58144968b9860b8c1384591359bbe5a5d6ebb2f638f9998e0b3e",
-  "rows": 111
+  "fetched_at": "2026-12-15T01:30:57Z",
+  "sha256": "3d840e1a60184a3b001e11cac3466e35c23670dd65bbce8411a7a4f4775002db",
+  "rows": 153
 }
